@@ -1,10 +1,8 @@
 
 
 # Banco de Pruebas Fotovoltaico - Proyecto
-Debe descargar el comprimido y extraerlo para ver los archivos de configuracion para el iGate.
 
-
-#Proyecto
+# Proyecto
 # Detalle del proyecto
 El proyecto consiste en el diseño e implementación de un banco de pruebas electrónico para la caracterización eléctrica y térmica de paneles fotovoltaicos. El sistema utiliza una Raspberry Pi 4B como unidad principal de procesamiento, encargada de adquirir los datos de los sensores, controlar la iluminación halógena y mostrar los resultados mediante una interfaz gráfica desarrollada en Python. El banco permite realizar mediciones de voltaje de circuito abierto (Voc), corriente de cortocircuito (Isc) y comportamiento del panel bajo carga. Además, recopila información de irradiancia y temperatura, y permite visualizar imágenes térmicas para identificar posibles puntos calientes en la superficie del panel.
 <img width="1600" height="1200" alt="Banco" src="https://github.com/user-attachments/assets/e8485479-3f54-45cc-a986-fbc6663a0904" />
